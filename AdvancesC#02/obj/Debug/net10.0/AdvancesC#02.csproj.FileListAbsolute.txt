@@ -1,0 +1,16 @@
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\bin\Debug\net10.0\AdvancesC#02.exe
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\bin\Debug\net10.0\AdvancesC#02.deps.json
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\bin\Debug\net10.0\AdvancesC#02.runtimeconfig.json
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\bin\Debug\net10.0\AdvancesC#02.runtimeconfig.dev.json
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\bin\Debug\net10.0\AdvancesC#02.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\bin\Debug\net10.0\AdvancesC#02.pdb
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\obj\Debug\net10.0\AdvancesC#02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\obj\Debug\net10.0\AdvancesC#02.AssemblyInfoInputs.cache
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\obj\Debug\net10.0\AdvancesC#02.AssemblyInfo.cs
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\obj\Debug\net10.0\AdvancesC#02.csproj.CoreCompileInputs.cache
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\obj\Debug\net10.0\AdvancesC#02.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\obj\Debug\net10.0\refint\AdvancesC#02.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\obj\Debug\net10.0\AdvancesC#02.pdb
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\obj\Debug\net10.0\AdvancesC#02.genruntimeconfig.cache
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\obj\Debug\net10.0\ref\AdvancesC#02.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\Advanced C#\AdvancesC#02\AdvancesC#02\obj\Debug\net10.0\Advances.07DC7234.Up2Date
